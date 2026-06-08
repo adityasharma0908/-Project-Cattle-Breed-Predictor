@@ -17,7 +17,7 @@ Limitations
 2) The breed recognition result is currently shown using static logic.
 3) Future integration of a real ML model (TensorFlow 2 or backend API using Flask) can be done for accurate predictions.
 
-Future Scope
+Future Scope:
 1) Integrate with a trained CNN-based ML model for real-time predictions
 2) Support database of cattle and buffalo breed images
 3) Option for mobile/web app deployment for farmers and researchers
